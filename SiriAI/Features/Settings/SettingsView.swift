@@ -1,9 +1,7 @@
-import AuthenticationServices
 import ArchonFull
 import SwiftUI
 
 private enum ArchonSettingsSection: String, CaseIterable, Identifiable {
-    case general = "General"
     case intelligence = "Intelligence"
     case agent = "Agent"
     case models = "Models"
@@ -19,8 +17,7 @@ private enum ArchonSettingsSection: String, CaseIterable, Identifiable {
 }
 
 struct SettingsView: View {
-    @State private var authentication = AuthenticationViewModel()
-    @State private var selection: ArchonSettingsSection? = .general
+    @State private var selection: ArchonSettingsSection? = .intelligence
 
     var body: some View {
         NavigationSplitView {
@@ -29,18 +26,20 @@ struct SettingsView: View {
             }
             .listStyle(.sidebar)
             .frame(minWidth: 180)
+            .toolbar(removing: .sidebarToggle)
         } detail: {
-            Form { content(for: selection ?? .general) }
+            Form { content(for: selection ?? .intelligence) }
                 .formStyle(.grouped)
                 .frame(minWidth: 620, minHeight: 560)
+                .toolbar(removing: .sidebarToggle)
         }
+        .toolbar(removing: .sidebarToggle)
     }
 
     private func icon(for section: ArchonSettingsSection) -> String {
         switch section {
-        case .general: "gearshape"
         case .intelligence: "brain"
-        case .agent: "point.topology.arrowtriangle triangular"
+        case .agent: "cpu"
         case .models: "shippingbox"
         case .memory: "memories"
         case .search: "magnifyingglass"
@@ -56,7 +55,6 @@ struct SettingsView: View {
     @ViewBuilder
     private func content(for section: ArchonSettingsSection) -> some View {
         switch section {
-        case .general: generalSection
         case .intelligence: ArchonIntelligenceSettings()
         case .agent: ArchonAgentSettings()
         case .models: Section("ArchonModels") { ModelLibraryView().frame(minHeight: 430) }
@@ -68,27 +66,6 @@ struct SettingsView: View {
         case .computerUse: ArchonComputerUseSettings()
         case .privacy: ArchonPrivacySettings()
         case .capabilities: ArchonCapabilitiesSettings()
-        }
-    }
-
-    @ViewBuilder
-    private var generalSection: some View {
-        Section("Account") {
-            if let account = authentication.account {
-                LabeledContent("Signed in", value: account.displayName)
-                Button("Sign Out", role: .destructive, action: authentication.signOut)
-            } else {
-                SignInWithAppleButton(.signIn) { request in
-                    request.requestedScopes = [.fullName, .email]
-                } onCompletion: { result in authentication.handle(result) }
-                .signInWithAppleButtonStyle(.black)
-                .frame(height: AppSizes.heightStandard)
-            }
-        }
-        Section("iCloud") {
-            LabeledContent("Conversation sync", value: "CloudKit private database")
-            Text("ArchonMemory can also use the same private CloudKit container when memory sync is enabled.")
-                .font(AppFonts.caption).foregroundStyle(.secondary)
         }
     }
 }
