@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleDisplayName</key><string>Siri AI</string>
+	<key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIconFile</key><string></string>
+	<key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>LSMinimumSystemVersion</key><string>27.0</string>
+	<key>NSHumanReadableCopyright</key><string>Copyright © 2026 Nitiphoom. All rights reserved.</string>
+	<key>NSMicrophoneUsageDescription</key><string>Siri AI uses the microphone only when you start voice input.</string>
+	<key>NSSpeechRecognitionUsageDescription</key><string>Siri AI transcribes voice input so you can talk to Siri.</string>
+	<key>NSPhotoLibraryUsageDescription</key><string>Siri AI attaches only the photos you choose to a conversation.</string>
+	<key>ITSAppUsesNonExemptEncryption</key><false/>
+	<key>NSPrincipalClass</key><string>NSApplication</string>
+</dict>
+</plist>

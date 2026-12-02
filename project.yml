@@ -1,0 +1,83 @@
+name: SiriAI
+options:
+  bundleIdPrefix: com.nitiphoom.siriai
+  createIntermediateGroups: true
+  deploymentTarget:
+    macOS: "27.0"
+packages:
+  ArchonKit:
+    url: https://github.com/VM451/ArchonKit.git
+    revision: f8c9796467dc24cc2e32c3838342a32feef5ff94
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "27.0"
+    GENERATE_INFOPLIST_FILE: "NO"
+    SWIFT_EMIT_LOC_STRINGS: "NO"
+    ENABLE_TESTABILITY: "YES"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: TV65VT5D4V
+targets:
+  SiriAI:
+    type: application
+    platform: macOS
+    sources:
+      - path: SiriAI
+    dependencies:
+      - package: ArchonKit
+        product: ArchonFull
+      - package: ArchonKit
+        product: ArchonInference
+      - package: ArchonKit
+        product: ArchonMemoryProxima
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nitiphoom.siriai.mac
+        PRODUCT_NAME: Siri AI
+        PRODUCT_MODULE_NAME: SiriAI
+        INFOPLIST_FILE: SiriAI/Info.plist
+        CODE_SIGN_ENTITLEMENTS: SiriAI/SiriAI.entitlements
+        INFOPLIST_KEY_CFBundleDisplayName: Siri AI
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.productivity
+      configs:
+        Debug:
+          SWIFT_COMPILATION_MODE: singlefile
+          SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+          DEBUG_INFORMATION_FORMAT: dwarf
+          ONLY_ACTIVE_ARCH: YES
+          CODE_SIGN_STYLE: Manual
+          CODE_SIGN_IDENTITY: "Mac Developer: Created via API (76GQ5UFP88)"
+          PROVISIONING_PROFILE_SPECIFIER: "Siri AI Mac Dev Local"
+  SiriAITests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: SiriAITests
+    dependencies:
+      - target: SiriAI
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nitiphoom.siriai.tests
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Siri AI.app/Contents/MacOS/Siri AI"
+        GENERATE_INFOPLIST_FILE: "YES"
+      configs:
+        Debug:
+          SWIFT_COMPILATION_MODE: singlefile
+          SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+          DEBUG_INFORMATION_FORMAT: dwarf
+          ONLY_ACTIVE_ARCH: YES
+schemes:
+  SiriAI:
+    build:
+      targets:
+        SiriAI: all
+        SiriAITests: test
+    run:
+      config: Debug
+    test:
+      config: Debug
+      testPlans:
+        - path: Fast.xctestplan
+          default: true
+        - path: Full.xctestplan

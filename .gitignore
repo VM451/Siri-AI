@@ -1,0 +1,7 @@
+# Local verification, build, signing, and machine-specific artifacts
+.*
+!.gitignore
+signing/
+xcuserdata/
+.DS_Store
+graphify-out/

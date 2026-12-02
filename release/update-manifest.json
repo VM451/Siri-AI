@@ -1,0 +1,12 @@
+{
+  "platform": "macos",
+  "channel": "direct",
+  "latestVersion": "1.0.0",
+  "latestBuild": 1,
+  "minimumSupportedVersion": "0.0.0",
+  "minimumSupportedBuild": 0,
+  "forceUpdate": true,
+  "updateURL": "https://github.com/VM451/Siri-AI/releases/tag/v1.0.0",
+  "message": "Update required to continue using Siri AI.",
+  "expiresAt": "2027-12-31T23:59:59Z"
+}

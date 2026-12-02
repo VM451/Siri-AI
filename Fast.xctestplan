@@ -1,0 +1,26 @@
+{
+  "configurations" : [
+    {
+      "id" : "1CED5631-EED7-4201-8FFC-8E59A9A0A13E",
+      "name" : "Fast",
+      "options" : {
+        "testTimeoutsEnabled" : true,
+        "defaultTestExecutionTimeAllowance" : 15
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : false
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:SiriAI.xcodeproj",
+        "identifier" : "3A83D3B32BF5A1C83232BE06",
+        "name" : "SiriAITests"
+      }
+    }
+  ],
+  "version" : 1
+}
