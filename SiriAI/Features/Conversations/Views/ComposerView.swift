@@ -7,6 +7,7 @@ struct ComposerView: View {
     let startVoice: () -> Void
     @State private var isImporterPresented = false
     @State private var importerTypes: [UTType] = [.item]
+    @State private var captureError: String?
 
     var body: some View {
         VStack(spacing: AppSpacing.small) {
@@ -24,6 +25,18 @@ struct ComposerView: View {
                 urls.forEach(viewModel.addAttachment(from:))
             }
         }
+        .onReceive(NotificationCenter.default.publisher(for: .archonFocusComposer)) { _ in
+            guard let view = ComposerNSTextView.active, let window = view.window else { return }
+            window.makeFirstResponder(view)
+        }
+        .onReceive(NotificationCenter.default.publisher(for: .archonCaptureScreen)) { _ in
+            captureScreen()
+        }
+        .alert("Screen Capture Unavailable", isPresented: Binding(get: { captureError != nil }, set: { if !$0 { captureError = nil } })) {
+            Button("OK", role: .cancel) {}
+        } message: {
+            Text(captureError ?? "")
+        }
     }
 
     private var attachmentMenu: some View {
@@ -40,6 +53,16 @@ struct ComposerView: View {
                     importerTypes = [.item]
                     isImporterPresented = true
                 }
+                Divider()
+                Button("Web Search") {
+                    viewModel.inputText = "/search "
+                }
+                Button("Memory Recall") {
+                    viewModel.inputText = "/memory "
+                }
+                Button("Capture Screen") {
+                    captureScreen()
+                }
             } label: {
                 Image(systemName: "plus")
                     .font(.system(size: 18, weight: .regular))
@@ -51,6 +74,17 @@ struct ComposerView: View {
         }
         .frame(width: AppSizes.composerControl, height: AppSizes.composerControl)
         .contentShape(Rectangle())
+    }
+
+    private func captureScreen() {
+        Task {
+            do {
+                let capture = try await ArchonRuntime.shared.captureScreenAttachment()
+                viewModel.pendingAttachments.append(capture)
+            } catch {
+                captureError = error.localizedDescription
+            }
+        }
     }
 
     private var inputPill: some View {

@@ -17,6 +17,7 @@
 	<key>NSMicrophoneUsageDescription</key><string>Siri AI uses the microphone only when you start voice input.</string>
 	<key>NSSpeechRecognitionUsageDescription</key><string>Siri AI transcribes voice input so you can talk to Siri.</string>
 	<key>NSPhotoLibraryUsageDescription</key><string>Siri AI attaches only the photos you choose to a conversation.</string>
+	<key>NSScreenCaptureUsageDescription</key><string>Siri AI captures the screen only when you choose Capture Screen for a conversation.</string>
 	<key>ITSAppUsesNonExemptEncryption</key><false/>
 	<key>NSPrincipalClass</key><string>NSApplication</string>
 </dict>

@@ -19,6 +19,7 @@
 		1CC0EC8D70473AE27EEEFFE7 /* MarkdownRendererView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2B32DCC37BEB381C3037800 /* MarkdownRendererView.swift */; };
 		1E40D183C10257C731B6CA0F /* ResponsePDFExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C557C7734BE8123647E1924B /* ResponsePDFExporter.swift */; };
 		1E87B581512EF02F5F491DB7 /* UpdateGateService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D55D3590CA9EDBE902E68CEF /* UpdateGateService.swift */; };
+		20CED8403BEEE1EAFF774866 /* ArchonRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9CC596D513C984E3EC00049 /* ArchonRuntime.swift */; };
 		2AD44587EDD838E53BCF4245 /* SemanticVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1790629111502F8BF4C84740 /* SemanticVersion.swift */; };
 		2AD9BCC9565BDD64C61A38D7 /* MainSplitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 494A6C1B8825BF790FA404DE /* MainSplitView.swift */; };
 		2F2899D3313AEB86637BDDEF /* ConversationCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29A01D36930E0375FBAA2778 /* ConversationCardView.swift */; };
@@ -39,6 +40,7 @@
 		5AB470DB40AD96129C190ABA /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E34047985FC8B887158CC0A4 /* RootView.swift */; };
 		5DD5A7AE12DAE0550BAB124D /* IntelligenceResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D3F6DE71DE38AD8C7ED1B20 /* IntelligenceResponse.swift */; };
 		62D6E5890096B078CB07DD20 /* AuthenticationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FDF38DC09FEC2AC1B1F4270 /* AuthenticationViewModel.swift */; };
+		74BD20774CD503534CA31D50 /* ArchonCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = A65BF917FF3B135C476CA2AD /* ArchonCommands.swift */; };
 		755604FCF4A4C34DF0805E96 /* ConversationSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FBB2D0D550532C6E1948A5A /* ConversationSection.swift */; };
 		7B6108E1DB221EAF3D321CC9 /* LegacySampleDataCleanup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 202042958CA04CB380C37BDA /* LegacySampleDataCleanup.swift */; };
 		7DFD377F62579FE03FC3913C /* EmptyDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6F438F6F151DD0B4470AB41 /* EmptyDetailView.swift */; };
@@ -51,9 +53,12 @@
 		90D3A7DCA3F5651EDF6C06BE /* InlineMarkdownText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22ACBACA6D08256D7AAE5D7B /* InlineMarkdownText.swift */; };
 		94716CD9198271E5C4D59442 /* GlassControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92705B757B559D394DA0215D /* GlassControls.swift */; };
 		949ECB3D6873A9EAE43A1441 /* MarkdownTestContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DFEC2489A0F80F7BBE945DB /* MarkdownTestContent.swift */; };
+		954588FC2D163756962EA34E /* ArchonShowcaseModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBEDBFABD7427AA217709DD1 /* ArchonShowcaseModels.swift */; };
 		97F79A36794A20C9C83CFBD8 /* ArchonMemoryProxima in Frameworks */ = {isa = PBXBuildFile; productRef = FEBFBD37BCDA4667F4AC60A8 /* ArchonMemoryProxima */; };
 		9C5932254C64F618CBBCA39B /* AppFonts.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8DA378386EB567E3681B6BE /* AppFonts.swift */; };
 		9D5C032E9C0271937C53D0C0 /* AppSpacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06A4E6247EEADD908205E987 /* AppSpacing.swift */; };
+		A00EA5D904BEB0BF2F5524B5 /* ArchonSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE4A19C0081D12B66D7EC056 /* ArchonSettings.swift */; };
+		A2B09454B294E31A19BB7CFF /* ArchonAgentShowcase.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA4AE8AE1EABEA1F50B2EC2A /* ArchonAgentShowcase.swift */; };
 		A643A184902842EBFD64E0A8 /* ComposerTextViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A37FC11AD41E85F14F7ADF26 /* ComposerTextViewTests.swift */; };
 		A7098C416143CCE9EBA5BE77 /* UpdateRequiredView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 641DD3871A4D07C3C5912667 /* UpdateRequiredView.swift */; };
 		A84E00F9D2731AD071F78689 /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = D460F12B2A372DD147798A9C /* Message.swift */; };
@@ -77,7 +82,9 @@
 		F13A75FA9524D61D93E23494 /* MathBlockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 643FB04BF648D8B450C32688 /* MathBlockView.swift */; };
 		F6480063AFC7BE487CB51F55 /* MarkdownParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7305DD92A7C7365892AEF136 /* MarkdownParserTests.swift */; };
 		F9C78B67E40587DBE2E39D38 /* Conversation.swift in Sources */ = {isa = PBXBuildFile; fileRef = C64F484E678E6DCED53631DA /* Conversation.swift */; };
+		FC3B86A9A90F05412BE31EA4 /* ArchonIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEEB7AD4A8C0A003D4B879C7 /* ArchonIntegrationTests.swift */; };
 		FD5F823D9AB6DB6D703B539C /* IntelligenceRouterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5802DD939229205FEA406D9F /* IntelligenceRouterTests.swift */; };
+		FFC6E688B278ED1626AE6C63 /* ArchonRuntime+Showcase.swift in Sources */ = {isa = PBXBuildFile; fileRef = E94311F776E39E0AA867EE3F /* ArchonRuntime+Showcase.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -132,17 +139,22 @@
 		A28EB7139EDEA12B9169109C /* MarkdownTableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownTableView.swift; sourceTree = "<group>"; };
 		A2B32DCC37BEB381C3037800 /* MarkdownRendererView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownRendererView.swift; sourceTree = "<group>"; };
 		A37FC11AD41E85F14F7ADF26 /* ComposerTextViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerTextViewTests.swift; sourceTree = "<group>"; };
+		A65BF917FF3B135C476CA2AD /* ArchonCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchonCommands.swift; sourceTree = "<group>"; };
 		A6F438F6F151DD0B4470AB41 /* EmptyDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyDetailView.swift; sourceTree = "<group>"; };
 		AB084B55A421564E3E57EB37 /* VoiceAudioMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceAudioMetrics.swift; sourceTree = "<group>"; };
 		B51ED56D2AFA4C34F0F96BB4 /* SiriOrbView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiriOrbView.swift; sourceTree = "<group>"; };
+		B9CC596D513C984E3EC00049 /* ArchonRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchonRuntime.swift; sourceTree = "<group>"; };
 		BA42B6EC9047475CE53D7FDF /* ConversationListViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationListViewModelTests.swift; sourceTree = "<group>"; };
 		BAD64115F16AA8BF578A524F /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		BBEDBFABD7427AA217709DD1 /* ArchonShowcaseModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchonShowcaseModels.swift; sourceTree = "<group>"; };
 		BEAD6AB4733EE1D2EFE58A4C /* Attachment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Attachment.swift; sourceTree = "<group>"; };
 		C4BDFEBC1DA4A30F8A815427 /* MessageActionBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageActionBar.swift; sourceTree = "<group>"; };
 		C557C7734BE8123647E1924B /* ResponsePDFExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResponsePDFExporter.swift; sourceTree = "<group>"; };
 		C64F484E678E6DCED53631DA /* Conversation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Conversation.swift; sourceTree = "<group>"; };
 		C66207813CEF2CCE8521A492 /* ComposerTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerTextView.swift; sourceTree = "<group>"; };
 		C847C8238D1A2BF0AE598B13 /* VoiceSessionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceSessionViewModel.swift; sourceTree = "<group>"; };
+		CE4A19C0081D12B66D7EC056 /* ArchonSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchonSettings.swift; sourceTree = "<group>"; };
+		CEEB7AD4A8C0A003D4B879C7 /* ArchonIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchonIntegrationTests.swift; sourceTree = "<group>"; };
 		CF217BFFED98658C61A95611 /* VoiceOrbTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceOrbTests.swift; sourceTree = "<group>"; };
 		D0108CC4F61889B6526094AB /* SiriWatermarkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiriWatermarkView.swift; sourceTree = "<group>"; };
 		D460F12B2A372DD147798A9C /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
@@ -152,11 +164,13 @@
 		D55D3590CA9EDBE902E68CEF /* UpdateGateService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateGateService.swift; sourceTree = "<group>"; };
 		D73D9630A6FB4E7D67D5212D /* ChatDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatDetailView.swift; sourceTree = "<group>"; };
 		D94E71F0A77B12E4177E0D8D /* ConversationSidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationSidebarView.swift; sourceTree = "<group>"; };
+		DA4AE8AE1EABEA1F50B2EC2A /* ArchonAgentShowcase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchonAgentShowcase.swift; sourceTree = "<group>"; };
 		DE91C7DD116D05E0B9CB317E /* IntelligenceRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntelligenceRouter.swift; sourceTree = "<group>"; };
 		E1D1A78A370BEA0C5F78D824 /* ConversationRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationRowView.swift; sourceTree = "<group>"; };
 		E32AF51CAAF2FEFB75D92B17 /* ArchonIntegrationProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchonIntegrationProbe.swift; sourceTree = "<group>"; };
 		E34047985FC8B887158CC0A4 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		E5E03FD8E51D9F11473978B6 /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
+		E94311F776E39E0AA867EE3F /* ArchonRuntime+Showcase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ArchonRuntime+Showcase.swift"; sourceTree = "<group>"; };
 		EEF82F4A9C6C3A0D186A7B96 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
 		F1787A3E645594BCD33C9C8C /* SiriAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SiriAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F447C5750919864B3A3632C0 /* MarkdownBlock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownBlock.swift; sourceTree = "<group>"; };
@@ -206,6 +220,7 @@
 		40BE75624A65EA1264F3B375 /* SiriAITests */ = {
 			isa = PBXGroup;
 			children = (
+				CEEB7AD4A8C0A003D4B879C7 /* ArchonIntegrationTests.swift */,
 				A37FC11AD41E85F14F7ADF26 /* ComposerTextViewTests.swift */,
 				BA42B6EC9047475CE53D7FDF /* ConversationListViewModelTests.swift */,
 				5802DD939229205FEA406D9F /* IntelligenceRouterTests.swift */,
@@ -221,7 +236,12 @@
 		618FE9D54B7BF69AF15C63C8 /* Archon */ = {
 			isa = PBXGroup;
 			children = (
+				DA4AE8AE1EABEA1F50B2EC2A /* ArchonAgentShowcase.swift */,
 				E32AF51CAAF2FEFB75D92B17 /* ArchonIntegrationProbe.swift */,
+				B9CC596D513C984E3EC00049 /* ArchonRuntime.swift */,
+				E94311F776E39E0AA867EE3F /* ArchonRuntime+Showcase.swift */,
+				CE4A19C0081D12B66D7EC056 /* ArchonSettings.swift */,
+				BBEDBFABD7427AA217709DD1 /* ArchonShowcaseModels.swift */,
 			);
 			path = Archon;
 			sourceTree = "<group>";
@@ -354,6 +374,7 @@
 		B5C32DDE3AB277CA17120BE5 /* App */ = {
 			isa = PBXGroup;
 			children = (
+				A65BF917FF3B135C476CA2AD /* ArchonCommands.swift */,
 				494A6C1B8825BF790FA404DE /* MainSplitView.swift */,
 				E34047985FC8B887158CC0A4 /* RootView.swift */,
 			);
@@ -497,6 +518,8 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				1356E11A094AF2ECF9D60CF3 /* XCRemoteSwiftPackageReference "ArchonKit" */,
+				B920FD57C779FCCE05970923 /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+				65FCF849D95D9C6F85A92436 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 7507D537390325EAF7E6E5D8 /* Products */;
@@ -532,7 +555,13 @@
 				9D5C032E9C0271937C53D0C0 /* AppSpacing.swift in Sources */,
 				E7750E4541245714B302E9FA /* AppleAccount.swift in Sources */,
 				424C95D02641192AB2BA1DF3 /* AppleIntelligenceService.swift in Sources */,
+				A2B09454B294E31A19BB7CFF /* ArchonAgentShowcase.swift in Sources */,
+				74BD20774CD503534CA31D50 /* ArchonCommands.swift in Sources */,
 				8A067C607A1462CF59F72E76 /* ArchonIntegrationProbe.swift in Sources */,
+				FFC6E688B278ED1626AE6C63 /* ArchonRuntime+Showcase.swift in Sources */,
+				20CED8403BEEE1EAFF774866 /* ArchonRuntime.swift in Sources */,
+				A00EA5D904BEB0BF2F5524B5 /* ArchonSettings.swift in Sources */,
+				954588FC2D163756962EA34E /* ArchonShowcaseModels.swift in Sources */,
 				D816E8D99BB19BE1FC2CFEA1 /* Attachment.swift in Sources */,
 				C9D25C3D1E0A97CD35BDA27B /* AttachmentImageView.swift in Sources */,
 				62D6E5890096B078CB07DD20 /* AuthenticationViewModel.swift in Sources */,
@@ -591,6 +620,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FC3B86A9A90F05412BE31EA4 /* ArchonIntegrationTests.swift in Sources */,
 				A643A184902842EBFD64E0A8 /* ComposerTextViewTests.swift in Sources */,
 				8B2CD4F6C26D58AC932EB1C1 /* ConversationListViewModelTests.swift in Sources */,
 				FD5F823D9AB6DB6D703B539C /* IntelligenceRouterTests.swift in Sources */,
@@ -865,6 +895,22 @@
 			requirement = {
 				kind = revision;
 				revision = f8c9796467dc24cc2e32c3838342a32feef5ff94;
+			};
+		};
+		65FCF849D95D9C6F85A92436 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ml-explore/mlx-swift-lm.git";
+			requirement = {
+				kind = exactVersion;
+				version = 3.31.4;
+			};
+		};
+		B920FD57C779FCCE05970923 /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift.git";
+			requirement = {
+				kind = exactVersion;
+				version = 6.29.3;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

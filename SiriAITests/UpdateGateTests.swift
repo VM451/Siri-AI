@@ -11,6 +11,15 @@ struct UpdateGateTests {
         #expect(UpdateEvaluator.isUnsupported(installedVersion: "1.1.0", installedBuild: 2, minimumVersion: "1.1.0", minimumBuild: 2) == false)
     }
 
+
+    @Test func newerVersionWithDifferentBuildIsNotBlocked() {
+        #expect(UpdateEvaluator.isUnsupported(installedVersion: "1.2.0", installedBuild: 1, minimumVersion: "1.1.0", minimumBuild: 99) == false)
+    }
+
+    @Test func sameVersionLowerBuildIsBlocked() {
+        #expect(UpdateEvaluator.isUnsupported(installedVersion: "1.1.0", installedBuild: 1, minimumVersion: "1.1.0", minimumBuild: 2) == true)
+    }
+
     @Test func malformedVersionFailsValidation() {
         #expect(UpdateEvaluator.isUnsupported(installedVersion: "bad", installedBuild: 1, minimumVersion: "1.0", minimumBuild: 1) == nil)
     }

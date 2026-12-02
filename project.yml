@@ -8,6 +8,12 @@ packages:
   ArchonKit:
     url: https://github.com/VM451/ArchonKit.git
     revision: f8c9796467dc24cc2e32c3838342a32feef5ff94
+  GRDB:
+    url: https://github.com/groue/GRDB.swift.git
+    exactVersion: 6.29.3
+  MLXSwiftLM:
+    url: https://github.com/ml-explore/mlx-swift-lm.git
+    exactVersion: 3.31.4
 settings:
   base:
     SWIFT_VERSION: "6.0"

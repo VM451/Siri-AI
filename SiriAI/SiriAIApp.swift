@@ -13,6 +13,7 @@ struct SiriAIApp: App {
         .modelContainer(container)
         .defaultSize(width: 1470, height: 834)
         .windowStyle(.hiddenTitleBar)
+        .commands { ArchonCommands() }
 
         Settings {
             SettingsView()

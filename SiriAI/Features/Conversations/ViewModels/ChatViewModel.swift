@@ -20,11 +20,11 @@ final class ChatViewModel {
         }
     }
 
-    private let intelligenceService: AppleIntelligenceService
+    private let intelligenceService: ArchonRuntime
     private var responseTask: Task<Void, Never>?
 
     init(
-        intelligenceService: AppleIntelligenceService = .shared,
+        intelligenceService: ArchonRuntime = .shared,
         voiceSession: VoiceSessionViewModel? = nil
     ) {
         self.intelligenceService = intelligenceService

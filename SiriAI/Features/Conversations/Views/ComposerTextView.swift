@@ -7,6 +7,7 @@ struct ComposerTextView: NSViewRepresentable {
 
     func makeNSView(context: Context) -> ComposerNSTextView {
         let view = ComposerNSTextView()
+        ComposerNSTextView.active = view
         view.delegate = context.coordinator
         view.onSubmit = onSubmit
         view.font = NSFont.systemFont(ofSize: 15)
@@ -55,6 +56,7 @@ struct ComposerTextView: NSViewRepresentable {
 }
 
 final class ComposerNSTextView: NSTextView {
+    static weak var active: ComposerNSTextView?
     var onSubmit: (() -> Void)?
 
     override var intrinsicContentSize: NSSize {
